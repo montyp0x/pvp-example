@@ -1,0 +1,55 @@
+{
+  "transactions": [
+    {
+      "hash": null,
+      "transactionType": "CALL",
+      "contractName": null,
+      "contractAddress": "0x2fd78567de2bf01a36248fa601df8602998b1f3f",
+      "function": "transfer(address,uint256)",
+      "arguments": [
+        "0x3553Ff7718A0B1760C82f953F8E39003314873dB",
+        "223581296173804572850945"
+      ],
+      "transaction": {
+        "from": "0xe3bad39b9a2330104d0399b17333d994f38c509d",
+        "to": "0x2fd78567de2bf01a36248fa601df8602998b1f3f",
+        "gas": "0xfc11",
+        "value": "0x0",
+        "input": "0xa9059cbb0000000000000000000000003553ff7718a0b1760c82f953f8e39003314873db000000000000000000000000000000000000000000002f585dc93d9960ab3b01",
+        "nonce": "0x178",
+        "chainId": "0xaa36a7"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    },
+    {
+      "hash": null,
+      "transactionType": "CALL",
+      "contractName": null,
+      "contractAddress": "0x3553ff7718a0b1760c82f953f8e39003314873db",
+      "function": "manage(uint8,uint256)",
+      "arguments": [
+        "0",
+        "100"
+      ],
+      "transaction": {
+        "from": "0xe3bad39b9a2330104d0399b17333d994f38c509d",
+        "to": "0x3553ff7718a0b1760c82f953f8e39003314873db",
+        "gas": "0x5696c3",
+        "value": "0x0",
+        "input": "0xb4130abb00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000064",
+        "nonce": "0x179",
+        "chainId": "0xaa36a7"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    }
+  ],
+  "receipts": [],
+  "libraries": [],
+  "pending": [],
+  "returns": {},
+  "timestamp": 1756605495028,
+  "chain": 11155111,
+  "commit": null
+}

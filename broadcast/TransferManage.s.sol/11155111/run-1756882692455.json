@@ -1,0 +1,30 @@
+{
+  "transactions": [
+    {
+      "hash": null,
+      "transactionType": "CALL",
+      "contractName": null,
+      "contractAddress": "0x12cc56a4c542f538c38bd3bf4fca3a311a08d04e",
+      "function": "arbitrage()",
+      "arguments": [],
+      "transaction": {
+        "from": "0xe3bad39b9a2330104d0399b17333d994f38c509d",
+        "to": "0x12cc56a4c542f538c38bd3bf4fca3a311a08d04e",
+        "gas": "0x17a2b3e",
+        "value": "0x0",
+        "input": "0x69c8d338",
+        "nonce": "0x6c1",
+        "chainId": "0xaa36a7"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    }
+  ],
+  "receipts": [],
+  "libraries": [],
+  "pending": [],
+  "returns": {},
+  "timestamp": 1756882692455,
+  "chain": 11155111,
+  "commit": null
+}

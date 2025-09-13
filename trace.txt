@@ -1,0 +1,108 @@
+Compiling 78 files with Solc 0.8.30
+Solc 0.8.30 finished in 5.06s
+Compiler run successful with warnings:
+Warning (2072): Unused local variable.
+  --> script/DeployWithLib.sol:17:9:
+   |
+17 |         address ROUTER     = vm.envOr("ROUTER", address(0));
+   |         ^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+  --> script/DeployWithLib.sol:18:9:
+   |
+18 |         address NPM   = vm.envOr("NPM_ADDRESS", address(0));
+   |         ^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+  --> script/DeployWithLib.sol:19:9:
+   |
+19 |         address POOL         = vm.envOr("POOL_acUSDT_acALPHA", address(0));
+   |         ^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+  --> script/DeployWithLib.sol:20:9:
+   |
+20 |         address QUOTER         = vm.envOr("QUOTER", address(0));
+   |         ^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+  --> script/DeployWithLib.sol:21:9:
+   |
+21 |         address FACTORY         = vm.envOr("FACTORY", address(0));
+   |         ^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+  --> script/DeployWithLib.sol:23:9:
+   |
+23 |         address acUSDT = vm.envOr("acUSDT", address(0));
+   |         ^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+  --> script/DeployWithLib.sol:24:9:
+   |
+24 |         address acALPHA = vm.envOr("acALPHA", address(0));
+   |         ^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+  --> script/DeployWithLib.sol:25:9:
+   |
+25 |         address acUSDC = vm.envOr("acUSDC", address(0));
+   |         ^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+  --> script/DeployWithLib.sol:30:9:
+   |
+30 |         address diamond = DiamondUpgrades.deployDiamond(
+   |         ^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/bot/facets/core/BotActionFacet.sol:57:84:
+   |
+57 |  ... y botConfigParams) public returns (ActionInfoData memory actionInfoData, InternalBotConfigParams memory in ...
+   |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to pure
+  --> src/bot/facets/core/BotActionFacet.sol:57:5:
+   |
+57 |     function getActionInfo(BotConfigPar ... emory internalParams) { // override
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to pure
+  --> src/bot/facets/spot/UniswapViewFacet.sol:38:5:
+   |
+38 |     function getStorage() public view returns (LibUniswapStorage.UniswapStorage memory) {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Traces:
+  [8314404] → new DeployWithLib@0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519
+    └─ ← [Return] 41402 bytes of code
+
+  [26539] DeployWithLib::run()
+    ├─ [0] VM::envUint("PRIVATE_KEY") [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::addr(<pk>) [staticcall]
+    │   └─ ← [Return] 0xE3Bad39b9A2330104D0399b17333d994F38C509D
+    ├─ [0] VM::envOr("ROUTER", 0x0000000000000000000000000000000000000000) [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::envOr("NPM_ADDRESS", 0x0000000000000000000000000000000000000000) [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::envOr("POOL_acUSDT_acALPHA", 0x0000000000000000000000000000000000000000) [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::envOr("QUOTER", 0x0000000000000000000000000000000000000000) [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::envOr("FACTORY", 0x0000000000000000000000000000000000000000) [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::envOr("acUSDT", 0x0000000000000000000000000000000000000000) [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::envOr("acALPHA", 0x0000000000000000000000000000000000000000) [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::envOr("acUSDC", 0x0000000000000000000000000000000000000000) [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::startBroadcast(<pk>)
+    │   └─ ← [Return]
+    ├─ [0] VM::readFile(".diamond-upgrades/bot/facets.json") [staticcall]
+    │   └─ ← [Revert] vm.readFile: failed to read from "/Users/ramych/study/wntrmt/pvpd/.diamond-upgrades/bot/facets.json": No such file or directory (os error 2)
+    └─ ← [Revert] DesiredFacetsNotFound("bot")
+
+
+Error: script failed: DesiredFacetsNotFound("bot")
